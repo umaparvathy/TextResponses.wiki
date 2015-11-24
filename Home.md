@@ -22,14 +22,14 @@ We can use AppCompatActivity.
 
 **SQL Questions**
 
-**1. What is the use of SQlite open helper class in SQLite? **
+**1. What is the use of SQlite open helper class in SQLite?**
 
-Answer: A helper class to manage database creation and version management.
+**Answer:** A helper class to manage database creation and version management.
 
-**2. What is the use of OnUpgrade function in SQLiteOpenHelper class? **
+**2. What is the use of OnUpgrade function in SQLiteOpenHelper class?**
 
-Answer: This method is called when the database needs to be upgraded. The implementation should use this method to drop tables, add tables, or do anything else it needs to upgrade to the new schema version.
+**Answer:** This method is called when the database needs to be upgraded. The implementation should use this method to drop tables, add tables, or do anything else it needs to upgrade to the new schema version.
 
-**3. How to show sqlite database table information in android application what is the best way to do it? **
+**3. How to show sqlite database table information in android application what is the best way to do it?**
 
-Answer: The best way to show the database table information is using a ListView as it can show multiple rows of data which is similar to the relational database tables.
+**Answer:** The best way to show the database table information is using a ListView as it can show multiple rows of data which is similar to the relational database tables.
